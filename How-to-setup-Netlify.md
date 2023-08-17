@@ -30,7 +30,7 @@ Deploy this starter with one click on [Netlify](https://app.netlify.com/signup) 
 <img width="700" alt="Capture d’écran 2023-08-17 à 16 58 38" src="https://github.com/Estayparadox/prismic-gatsby-boilerplate/assets/19834789/be90fceb-96df-4505-8f14-38db66564d6c">
 
 
-### 4. ***Create a Webhook (optional)***
+### 4. **Create a Webhook (optional)**
 
   In order to trigger a deployment every time you update your content on Prismic, you need to create a webhook. To do so, create one in the continuous deployment section.
 
