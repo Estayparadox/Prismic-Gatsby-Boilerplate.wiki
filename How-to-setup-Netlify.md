@@ -1,10 +1,8 @@
-## 🚀 Quick start
-
 Deploy this starter with one click on [Netlify](https://app.netlify.com/signup) by creating your account and connect your repository:
 
 [<img src="https://www.netlify.com/img/deploy/button.svg" alt="Deploy to Netlify" />](https://app.netlify.com/start/deploy?repository=https://github.com/gatsbyjs/gatsby-starter-default)
 
-### 1. **Connect your repository**
+## 1. **🚀 Connect your repository**
 
    Connect your Github repository when creating your Netlify project
     
@@ -12,7 +10,7 @@ Deploy this starter with one click on [Netlify](https://app.netlify.com/signup) 
 <img width="700" alt="connect github" src="https://github.com/Estayparadox/prismic-gatsby-boilerplate/assets/19834789/4ee28e4d-b873-4b87-bfd8-41f8b03dd5df">
 
 
-### 2. **Add your environment variables**
+## 2. **🔒 Add your environment variables**
 
 <img width="700" alt="create env" src="https://github.com/Estayparadox/prismic-gatsby-boilerplate/assets/19834789/866fc371-6029-4bc5-8818-713c645618cf">
 
@@ -23,14 +21,14 @@ Deploy this starter with one click on [Netlify](https://app.netlify.com/signup) 
 <img width="700" alt="env variables" src="https://github.com/Estayparadox/prismic-gatsby-boilerplate/assets/19834789/a48d7160-eb8e-4781-8bc5-d3b8567d165f">
 
 
-### 3. **Build commands**
+## 3. **🖲️ Build commands**
 
    Define your build command as follow:
 
 <img width="700" alt="Capture d’écran 2023-08-17 à 16 58 38" src="https://github.com/Estayparadox/prismic-gatsby-boilerplate/assets/19834789/be90fceb-96df-4505-8f14-38db66564d6c">
 
 
-### 4. **Create a Webhook (optional)**
+## 4. **🪝 Create a Webhook (optional)**
 
   In order to trigger a deployment every time you update your content on Prismic, you need to create a webhook. To do so, create one in the continuous deployment section.
 
