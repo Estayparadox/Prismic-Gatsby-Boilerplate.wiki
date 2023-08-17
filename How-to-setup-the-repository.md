@@ -1,5 +1,31 @@
 ## 🚀 Quick start
 
+1.  **Add your env variables.**
+
+    ```shell
+    #Add your environement variables in the `.env` following the `.env.sample`
+    
+    # Prismic settings
+    PRISMIC_REPOSITORY_NAME=
+    PRISMIC_ACCESS_TOKEN=
+
+    # Website information
+    WEBSITE_BASE_URL=
+    WEBSITE_NAME=
+    WEBSITE_DESCRIPTION=
+    WEBSITE_THEME_COLOR=
+    ```
+
+    If you don't have the Prismic environment variables yet, follow [the Prismic setup steps documented here](https://github.com/Estayparadox/prismic-gatsby-boilerplate/wiki/How-to-setup-Prismic).
+
+2.  **Start developing.**
+
+    ```shell
+    cd prismic-gatsby-boilerplate/
+    npm run dev
+    ```
+
+
 ## 🧐 What's inside?
 
 A quick look at the top-level files and directories you'll see in a typical Gatsby project.
