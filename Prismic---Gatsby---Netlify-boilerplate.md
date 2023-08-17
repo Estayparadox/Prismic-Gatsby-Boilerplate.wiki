@@ -1,5 +1,3 @@
-# Prismic + Gatsby + Netlify boilerplate
-
 Start a new project with this boilerplate using Gatsby and Prismic then deploy it with Netlify!
 
 ## 📋 Table of content
