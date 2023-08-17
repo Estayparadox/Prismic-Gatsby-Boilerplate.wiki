@@ -1,6 +1,6 @@
 ## 🚀 Quick start
 
-1.  **Add your env variables.**
+### 1. **Add your env variables.**
 
     ```shell
     #Add your environement variables in the `.env` following the `.env.sample`
@@ -10,21 +10,41 @@
     PRISMIC_ACCESS_TOKEN=
 
     # Website information
-    WEBSITE_BASE_URL=
-    WEBSITE_NAME=
-    WEBSITE_DESCRIPTION=
-    WEBSITE_THEME_COLOR=
+    WEBSITE_BASE_URL= # This is your website url
+    WEBSITE_NAME= # This is your website name
+    WEBSITE_DESCRIPTION= # This is a short description used in the manifest file
+    WEBSITE_THEME_COLOR= # This is the theme color used as custom color for browser tabs
     ```
 
     If you don't have the Prismic environment variables yet, follow [the Prismic setup steps documented here](https://github.com/Estayparadox/prismic-gatsby-boilerplate/wiki/How-to-setup-Prismic).
 
-2.  **Start developing.**
+### 2. **Start developing.**
+
+***Gatsby develop***
+
+Compiles and serves a development build of your site that reflects your source code changes in the browser in real time.
 
     ```shell
     cd prismic-gatsby-boilerplate/
     npm run dev
     ```
 
+It should run at http://localhost:8000/
+GraphQL is available in Gatsby without a special install: a schema is automatically inferred and created when you run gatsby develop or gatsby build. When the site compiles, the data layer can be [explored](https://www.gatsbyjs.com/docs/how-to/querying-data/running-queries-with-graphiql/) at: http://localhost:8000/___graphql
+
+
+***Gatsby clean / build / serve***
+
+Delete the .cache and public directories. Should be run from the root of your project.
+Compiles your site for production so it can be deployed.
+Then serves the production build of your site for testing prior to deployment.
+
+    ```shell
+    cd prismic-gatsby-boilerplate/
+    npm run start
+    ```
+
+It should run at http://localhost:9000/
 
 ## 🧐 What's inside?
 
