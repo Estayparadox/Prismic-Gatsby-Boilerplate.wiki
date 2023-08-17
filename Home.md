@@ -2,13 +2,13 @@
 
 Start a new project with this boilerplate using Gatsby and Prismic then deploy it with Netlify!
 
-## Table of content
+## 📋 Table of content
 
 * How to setup Prismic
 * How to setup the repository
 * How to setup Netlify
 
-## Overview
+## 🧐 What's inside?
 
 A quick look at the top-level files and directories you'll see in a typical Gatsby project.
 
