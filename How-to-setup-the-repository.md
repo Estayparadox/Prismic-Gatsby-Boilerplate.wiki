@@ -1,6 +1,6 @@
 ## 🚀 Quick start
 
-### 1. **Add your env variables.**
+### 1. **🔒 Add your env variables.**
 
     ```shell
     #Add your environement variables in the `.env` following the `.env.sample`
@@ -18,7 +18,7 @@
 
     If you don't have the Prismic environment variables yet, follow [the Prismic setup steps documented here](https://github.com/Estayparadox/prismic-gatsby-boilerplate/wiki/How-to-setup-Prismic).
 
-### 2. **Start developing.**
+### 2. **👨‍💻 Start developing.**
 
 ***Gatsby develop***
 
