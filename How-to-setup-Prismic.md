@@ -18,3 +18,14 @@ Add and manage your content easily with Prismic by creating an account [here](ht
   Navigate through the `Documents` section and create your first document. It should be a `homepage` document as you previously created its document type. Then you can add some content in the empty fields. Once it's done, you can save and publish your changes.
 
 <img width="700" alt="Capture d’écran 2023-08-17 à 17 25 10" src="https://github.com/Estayparadox/prismic-gatsby-boilerplate/assets/19834789/37d24cb7-6d11-48da-b521-0c1c6859dd17">
+
+
+## 4. **🔒 Create the API secrets.**
+
+  In order to be able to query your content from the front-end of your app you'll need the Prismic secrets of your project. To create them, navigate to the `API and Security` section and generate an access token by adding the name of your application name (no need to add a Callback URL) then click on the `Add this application` button.
+
+<img width="700" alt="create Prismic secrets" src="https://github.com/Estayparadox/prismic-gatsby-boilerplate/assets/19834789/ab7ee306-53dc-4fd0-990d-383b397771ee">
+
+  You should now have a permanent access token. Copy it and past it in your `.env` file for the `PRISMIC_ACCESS_TOKEN` key. Don't forget to also add the `PRISMIC_REPOSITORY_NAME` in your .env too.
+
+  If you already have (or haven't) created your Netlify account and connected your Github project, you can also add these environment variables following [this documentation](https://github.com/Estayparadox/prismic-gatsby-boilerplate/wiki/How-to-setup-Netlify).
