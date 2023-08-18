@@ -16,9 +16,16 @@ WEBSITE_DESCRIPTION= # This is a short description used in the manifest file
 WEBSITE_THEME_COLOR= # This is the theme color used as custom color for browser tabs
 ```
 
-    If you don't have the Prismic environment variables yet, follow [the Prismic setup steps documented here](https://github.com/Estayparadox/prismic-gatsby-boilerplate/wiki/How-to-setup-Prismic).
+If you don't have the Prismic environment variables yet, follow [the Prismic setup steps documented here](https://github.com/Estayparadox/prismic-gatsby-boilerplate/wiki/How-to-setup-Prismic).
 
 ### 2. **👨‍💻 Start developing.**
+
+***Install packages***
+
+```shell
+cd prismic-gatsby-boilerplate/
+npm i
+```
 
 ***Gatsby develop***
 
